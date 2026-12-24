@@ -1,0 +1,3 @@
+# Copy into local.properties (do NOT commit local.properties)
+# sdk.dir=/path/to/your/Android/Sdk
+GEMINI_API_KEY=your_google_ai_studio_api_key_here
